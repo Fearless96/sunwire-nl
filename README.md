@@ -1,6 +1,9 @@
 # SunWire NL
 
 Electrical & sun-blind installer training simulator (NEN 1010, simplified).
+In **Dutch and English** – switch with the 🌐 English / Nederlands buttons at the top right of the menu.
+
+Opleidingssimulator voor elektra- en zonweringmonteurs (NEN 1010, vereenvoudigd), in het **Nederlands en Engels**.
 
 **Play on a phone or tablet (Android / iPhone / iPad):** https://fearless96.github.io/sunwire-nl/
 

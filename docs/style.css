@@ -98,7 +98,7 @@ ul.objs { list-style: none; padding-left: 4px; } ul.objs li { margin: 4px 0; } u
 
 /* menu */
 #menu { position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 40; display: flex; align-items: center; justify-content: center; background: radial-gradient(ellipse at 30% 20%, rgba(40,70,110,0.85), rgba(8,10,14,0.95)); overflow: auto; }
-.menucard { width: 920px; max-width: 95vw; padding: 30px 34px; background: rgba(14,18,24,0.85); border: 1px solid var(--line); border-radius: 16px; max-height: 94vh; overflow: auto; }
+.menucard { position: relative; width: 920px; max-width: 95vw; padding: 30px 34px; background: rgba(14,18,24,0.85); border: 1px solid var(--line); border-radius: 16px; max-height: 94vh; overflow: auto; }
 .menucard h1 { margin: 0; font-size: 44px; letter-spacing: .02em; }
 .menucard h1 span { color: var(--acc); }
 .menucard .sub { color: var(--muted); margin-bottom: 20px; }
@@ -276,3 +276,5 @@ body.touch .panel .close, body.touch .panel .back { top: 8px; }
 .cd-plan .cd-door { stroke: #c9a36a; stroke-width: 7; }
 .cd-plan .cd-fridge { fill: #e8eaec; stroke: #888; }
 .cd-plan .cd-room { fill: #9aa6b2; font-size: 12px; }
+.langpick { position: absolute; top: 14px; right: 16px; display: flex; gap: 4px; align-items: center; font-size: 13px; }
+.langpick .tab { padding: 3px 9px; font-size: 12px; }
