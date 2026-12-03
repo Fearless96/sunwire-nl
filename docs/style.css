@@ -284,3 +284,7 @@ body.touch .panel .close, body.touch .panel .back { top: 8px; }
 .tterm:hover > rect:first-child { stroke: #f2b705; stroke-width: 2.5; }
 .probepick { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; font-size: 12px; margin: 4px 0; }
 .probepick .tab { padding: 2px 8px; font-size: 12px; }
+.tterm.hasw { cursor: grab; }
+body.wiredrag, body.wiredrag * { cursor: grabbing !important; user-select: none; }
+body.wiredrag .tterm:hover > rect:first-child { stroke: #2e7d32; stroke-width: 3.5; }
+.swaprow .btn { margin: 2px 4px 2px 0; }
