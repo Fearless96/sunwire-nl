@@ -278,3 +278,9 @@ body.touch .panel .close, body.touch .panel .back { top: 8px; }
 .cd-plan .cd-room { fill: #9aa6b2; font-size: 12px; }
 .langpick { position: absolute; top: 14px; right: 16px; display: flex; gap: 4px; align-items: center; font-size: 13px; }
 .langpick .tab { padding: 3px 9px; font-size: 12px; }
+/* multimeter test points: highlight what the probe will touch */
+.tpt .ring { opacity: 0; transition: opacity .1s; }
+.tpt:hover .ring { opacity: 1; }
+.tterm:hover > rect:first-child { stroke: #f2b705; stroke-width: 2.5; }
+.probepick { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; font-size: 12px; margin: 4px 0; }
+.probepick .tab { padding: 2px 8px; font-size: 12px; }
